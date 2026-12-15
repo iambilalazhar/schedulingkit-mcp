@@ -8,3 +8,9 @@ Other clients that support secure Bearer headers can use a scoped workspace API 
 on the workspace-specific /mcp/booking/{team} URL copied from Settings. Never put keys in this package.
 Never enter credentials in a chat. Disconnect in Settings > Profile > Security.
 Customers finish booking in SchedulingKit. Authorized admins can confirm changes to free appointments.
+
+## Actions and permissions
+
+Authorized workspace users can create, reschedule and cancel bookings, change recurring visits, edit clients and availability, and update event types. Changes can notify attendees. Staff invitations send email. Owners can change staff roles and access. Activating workflows can send email or SMS. Checkout links require completion in SchedulingKit. The server does not collect payments or issue refunds.
+
+[Setup and access](https://app.schedulingkit.com/assistant-guide.html) · [Support](https://schedulingkit.com/contact-us)
