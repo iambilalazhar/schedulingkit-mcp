@@ -1,0 +1,10 @@
+{
+  "name": "schedulingkit",
+  "version": "1.5.0",
+  "description": "Find times and manage bookings, series, team access, event types, hours, clients and workflows with SchedulingKit.",
+  "author": {
+    "name": "SchedulingKit"
+  },
+  "homepage": "https://schedulingkit.com",
+  "privacyPolicyUrl": "https://schedulingkit.com/privacy-policy"
+}

@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "schedulingkit": {
+      "type": "http",
+      "url": "https://app.schedulingkit.com/mcp/booking"
+    }
+  }
+}
